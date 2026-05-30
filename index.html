@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Luu Poquiviqui Lash Design - Extensão de cílios especializada em Campo Grande. Agende pelo WhatsApp." />
+  <meta name="keywords" content="lash design, extensão de cílios, volume russo, volume brasileiro, Campo Grande, MS" />
+  <meta name="author" content="Luu Poquiviqui" />
+  <meta property="og:title" content="Luu Poquiviqui Lash Design" />
+  <meta property="og:description" content="Realce sua beleza com cílios perfeitos. Atendimento especializado em Lash Design." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?w=1200" />
+  <meta property="og:url" content="https://luupoquiviqui.com.br" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Luu Poquiviqui — Lash Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-text">Luu</span>
+        <span class="logo-sub">Poquiviqui</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="https://wa.me/5567981610454" target="_blank" class="nav-cta">Agendar</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#sobre" onclick="closeMobile()">Sobre</a>
+      <a href="#servicos" onclick="closeMobile()">Serviços</a>
+      <a href="#depoimentos" onclick="closeMobile()">Depoimentos</a>
+      <a href="https://wa.me/5567981610454" target="_blank" class="mobile-cta">Agendar pelo WhatsApp</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?w=1600&q=80" alt="Cílios perfeitos" class="hero-img" />
+      <div class="hero-overlay"></div>
+      <div class="hero-grain"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-fade">✦ Lash Design Especializado</p>
+      <h1 class="hero-title reveal-up">
+        Realce sua beleza<br/>
+        <em>com cílios perfeitos</em>
+      </h1>
+      <p class="hero-sub reveal-up delay-1">
+        Atendimento especializado em Lash Design para valorizar<br class="hide-mobile"/> ainda mais o seu olhar.
+      </p>
+      <div class="hero-btns reveal-up delay-2">
+        <a href="https://wa.me/5567981610454" target="_blank" class="btn btn-primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a href="https://www.instagram.com/luu_poquiviqui" target="_blank" class="btn btn-outline">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          Ver Instagram
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Deslize para ver mais</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section class="benefits" id="beneficios">
+    <div class="container">
+      <div class="benefits-grid">
+        <div class="benefit-card reveal-up">
+          <div class="benefit-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3>Atendimento Personalizado</h3>
+          <p>Cada cliente recebe atenção exclusiva, com procedimento moldado ao seu estilo e formato de olho.</p>
+        </div>
+        <div class="benefit-card reveal-up delay-1">
+          <div class="benefit-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Acabamento Natural</h3>
+          <p>Técnicas que respeitam seus cílios naturais, entregando leveza, volume e elegância no resultado final.</p>
+        </div>
+        <div class="benefit-card reveal-up delay-2">
+          <div class="benefit-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <h3>Materiais de Qualidade</h3>
+          <p>Uso exclusivo de produtos premium e hipoalergênicos, priorizando saúde e beleza dos seus cílios.</p>
+        </div>
+        <div class="benefit-card reveal-up delay-3">
+          <div class="benefit-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Resultado Duradouro</h3>
+          <p>Aplicação precisa que garante fixação duradoura, mantendo o volume e o charme por mais tempo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="container sobre-inner">
+      <div class="sobre-img-wrap reveal-fade">
+        <div class="sobre-img-ring"></div>
+        <div class="sobre-img-placeholder">
+          <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&q=80" alt="Luu Poquiviqui - Lash Designer" />
+        </div>
+        <div class="sobre-badge">✦ Lash Designer</div>
+      </div>
+      <div class="sobre-text reveal-up">
+        <p class="section-eyebrow">Quem sou eu</p>
+        <h2 class="section-title">Sobre <em>Luu Poquiviqui</em></h2>
+        <p>Sou apaixonada pelo poder que os cílios têm de transformar um olhar e elevar a autoestima de cada mulher. Com anos de experiência em Lash Design, me dedico a oferecer um atendimento cuidadoso, personalizado e com acabamento de alto padrão.</p>
+        <p>Cada procedimento é realizado com técnicas refinadas, materiais premium e muita atenção aos detalhes — porque acredito que toda mulher merece se sentir extraordinária.</p>
+        <div class="sobre-stats">
+          <div class="stat">
+            <span class="stat-num">500+</span>
+            <span class="stat-label">Clientes atendidas</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">Anos de experiência</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Satisfação garantida</span>
+          </div>
+        </div>
+        <a href="https://wa.me/5567981610454" target="_blank" class="btn btn-primary mt-btn">Agendar meu horário</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="servicos" id="servicos">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">O que ofereço</p>
+        <h2 class="section-title">Serviços <em>Especializados</em></h2>
+        <p class="section-desc">Técnicas exclusivas para cada tipo de olhar, sempre com acabamento impecável e materiais de primeira linha.</p>
+      </div>
+      <div class="servicos-grid">
+        <div class="servico-card reveal-up">
+          <div class="servico-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3>Extensão de Cílios</h3>
+          <p>Fio a fio aplicado com precisão para um resultado natural, delicado e perfeito para o dia a dia.</p>
+          <a href="https://wa.me/5567981610454" target="_blank" class="btn-servico">Agendar <span>→</span></a>
+        </div>
+        <div class="servico-card reveal-up delay-1">
+          <div class="servico-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Volume Brasileiro</h3>
+          <p>Técnica que cria volume encorpado e marcante, ideal para quem ama cílios cheios e bem definidos.</p>
+          <a href="https://wa.me/5567981610454" target="_blank" class="btn-servico">Agendar <span>→</span></a>
+        </div>
+        <div class="servico-card reveal-up delay-2">
+          <div class="servico-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h3>Volume Russo</h3>
+          <p>Máximo glamour com leques mega volumosos que transformam completamente o olhar com efeito dramático.</p>
+          <a href="https://wa.me/5567981610454" target="_blank" class="btn-servico">Agendar <span>→</span></a>
+        </div>
+        <div class="servico-card reveal-up delay-3">
+          <div class="servico-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <h3>Manutenção</h3>
+          <p>Reposição e retoques dos fios para manter seu olhar sempre fresco, perfeito e volumoso por mais tempo.</p>
+          <a href="https://wa.me/5567981610454" target="_blank" class="btn-servico">Agendar <span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="depoimentos" id="depoimentos">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">O que dizem</p>
+        <h2 class="section-title">Depoimentos <em>Reais</em></h2>
+      </div>
+      <div class="slider-wrap">
+        <div class="slider-viewport">
+          <div class="slider-track" id="sliderTrack">
+            <div class="slide">
+              <div class="slide-stars">★★★★★</div>
+              <blockquote>"Melhor atendimento da cidade! Meus cílios ficaram exatamente como eu sonhava. A Luu é extremamente cuidadosa e detalhista. Não troco por nada!"</blockquote>
+              <div class="slide-author">
+                <div class="author-avatar">A</div>
+                <div>
+                  <strong>Ana Paula</strong>
+                  <span>Cliente fiel</span>
+                </div>
+              </div>
+            </div>
+            <div class="slide">
+              <div class="slide-stars">★★★★★</div>
+              <blockquote>"Meus cílios ficaram perfeitos! Volume russo incrível, super natural e durou muito mais tempo do que esperava. Profissional top!"</blockquote>
+              <div class="slide-author">
+                <div class="author-avatar">J</div>
+                <div>
+                  <strong>Juliana M.</strong>
+                  <span>Volume Russo</span>
+                </div>
+              </div>
+            </div>
+            <div class="slide">
+              <div class="slide-stars">★★★★★</div>
+              <blockquote>"Atendimento maravilhoso! Me senti super à vontade e o resultado superou todas as minhas expectativas. Ambiente lindo e aconchegante. Recomendo demais!"</blockquote>
+              <div class="slide-author">
+                <div class="author-avatar">F</div>
+                <div>
+                  <strong>Fernanda K.</strong>
+                  <span>Extensão clássica</span>
+                </div>
+              </div>
+            </div>
+            <div class="slide">
+              <div class="slide-stars">★★★★★</div>
+              <blockquote>"Comecei a fazer manutenção com a Luu e simplesmente não consigo mais ficar sem. Olhar completamente transformado, me sinto uma outra pessoa!"</blockquote>
+              <div class="slide-author">
+                <div class="author-avatar">C</div>
+                <div>
+                  <strong>Carolina B.</strong>
+                  <span>Manutenção mensal</span>
+                </div>
+              </div>
+            </div>
+            <div class="slide">
+              <div class="slide-stars">★★★★★</div>
+              <blockquote>"A Luu é talentosíssima! Fiz volume brasileiro e o resultado ficou absolutamente divino. Já indiquei para todas as minhas amigas!"</blockquote>
+              <div class="slide-author">
+                <div class="author-avatar">M</div>
+                <div>
+                  <strong>Mariana L.</strong>
+                  <span>Volume Brasileiro</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn" aria-label="Anterior">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn" aria-label="Próximo">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REDES SOCIAIS -->
+  <section class="redes" id="redes">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Me encontre</p>
+        <h2 class="section-title">Redes <em>Sociais</em></h2>
+        <p class="section-desc">Siga para ver transformações incríveis e novidades em primeira mão.</p>
+      </div>
+      <div class="redes-grid">
+        <a href="https://www.instagram.com/luu_poquiviqui" target="_blank" class="rede-card reveal-up">
+          <div class="rede-icon instagram">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <div class="rede-info">
+            <h3>Instagram</h3>
+            <span>@luu_poquiviqui</span>
+          </div>
+          <div class="rede-arrow">→</div>
+        </a>
+        <a href="https://www.threads.com/@luu_poquiviqui" target="_blank" class="rede-card reveal-up delay-1">
+          <div class="rede-icon threads">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.582-1.289-.878-2.309-.884h-.05c-.645 0-1.75.165-2.55 1.106l-1.52-1.363C7.647 4.91 9.376 4.38 11.343 4.38h.1c1.525.009 2.8.422 3.789 1.226 1.155.937 1.811 2.309 1.95 4.087.047.572.063 1.16.047 1.76a7.84 7.84 0 0 1 1.55 1.237c.845.926 1.347 2.123 1.42 3.387.08 1.375-.263 2.83-1.203 4.022-1.738 2.215-4.547 3.003-7.807 2.902h-.003zm.68-9.762c-.071 0-.14.002-.21.005-1.773.096-2.895.846-2.826 1.966.077 1.333 1.73 1.686 2.82 1.629 1.14-.062 2.553-.512 2.802-2.894a10.27 10.27 0 0 0-2.586-.706z"/></svg>
+          </div>
+          <div class="rede-info">
+            <h3>Threads</h3>
+            <span>@luu_poquiviqui</span>
+          </div>
+          <div class="rede-arrow">→</div>
+        </a>
+        <a href="https://wa.me/5567981610454" target="_blank" class="rede-card reveal-up delay-2">
+          <div class="rede-icon whatsapp">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </div>
+          <div class="rede-info">
+            <h3>WhatsApp</h3>
+            <span>(67) 98161-0454</span>
+          </div>
+          <div class="rede-arrow">→</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final">
+    <div class="cta-bg"></div>
+    <div class="container cta-inner reveal-up">
+      <div class="cta-deco">✦</div>
+      <h2>Pronta para transformar<br/><em>seu olhar?</em></h2>
+      <p>Agende agora mesmo e descubra o poder de cílios que valorizam cada detalhe do seu rosto.</p>
+      <a href="https://wa.me/5567981610454" target="_blank" class="btn btn-cta">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Agendar Agora
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">Luu</span>
+        <span class="logo-sub">Poquiviqui Lash Design</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://wa.me/5567981610454" target="_blank">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          (67) 98161-0454
+        </a>
+        <a href="https://www.instagram.com/luu_poquiviqui" target="_blank">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+          @luu_poquiviqui
+        </a>
+        <a href="https://www.threads.com/@luu_poquiviqui" target="_blank">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.582-1.289-.878-2.309-.884h-.05c-.645 0-1.75.165-2.55 1.106l-1.52-1.363C7.647 4.91 9.376 4.38 11.343 4.38h.1c1.525.009 2.8.422 3.789 1.226 1.155.937 1.811 2.309 1.95 4.087.047.572.063 1.16.047 1.76a7.84 7.84 0 0 1 1.55 1.237c.845.926 1.347 2.123 1.42 3.387.08 1.375-.263 2.83-1.203 4.022-1.738 2.215-4.547 3.003-7.807 2.902h-.003zm.68-9.762c-.071 0-.14.002-.21.005-1.773.096-2.895.846-2.826 1.966.077 1.333 1.73 1.686 2.82 1.629 1.14-.062 2.553-.512 2.802-2.894a10.27 10.27 0 0 0-2.586-.706z"/></svg>
+          @luu_poquiviqui
+        </a>
+      </div>
+      <p class="footer-copy" id="copyright"></p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Flutuante -->
+  <a href="https://wa.me/5567981610454" target="_blank" class="whatsapp-float" id="whatsappFloat" aria-label="Falar no WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="float-tooltip">Falar agora</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
